@@ -48,4 +48,15 @@ add_executable(ojTestPractice
         differenceArray.c
         finiteCastle.c
         topTeam.c
+        rotateArrayByKStep.c
+        smallestMissingNumber.c
+        eliminationGame.c
+        strikeOut.c
+        moveZero.c
+        permutations.c
+        sumitAndKing.c
+        dheeruAndBio2.c
+        dheeruAndTut2.c
+        grandMasti.c
+        gandhiJayanthi.c
 )
